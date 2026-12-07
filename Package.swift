@@ -15,7 +15,7 @@ let package = Package(
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.6.4"),
         .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.11.0"),
         .package(url: "https://github.com/inner-active/DTExchangeSDK-iOS-SPM.git", exact: "8.4.7"),
-        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.5"),
+        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.6"),
     ],
     targets: [
         // ==================== Yodo1MasMediationFyber ====================
@@ -31,8 +31,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Yodo1MasMediationFyber",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationFyber/Yodo1MasMediationFyber-5.0.0-beta.5.zip",
-            checksum: "f140d491bc58f64843eb6615ce816542d9dfcc03974c7dfcd2a6994c5d43190b"
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationFyber/Yodo1MasMediationFyber-5.0.0-beta.6.zip",
+            checksum: "077ebb74ce0b874e5e86617446742d99b5135a947e43141eb238726d6a6ecae1"
         ),
         // ==================== Yodo1MasMediationFyber-AppLovinMediationFyberAdapter ====================
         .target(
@@ -46,7 +46,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationFyberAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationFyber/AppLovinMediationFyberAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationFyber/AppLovinMediationFyberAdapter-5.0.0-beta.6.zip",
             checksum: "393074ab6f5df5616cd2a7a95c3ec540a1b6d1c6b48d0baac76796c2883176c4"
         ),
         // ==================== Yodo1MasMediationFyber-DTExchangeAdapter ====================
@@ -61,7 +61,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "DTExchangeAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationFyber/DTExchangeAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationFyber/DTExchangeAdapter-5.0.0-beta.6.zip",
             checksum: "06a095c2db1306b710b65112b617944924faeb07c1163452a87bafa1362bcc30"
         ),
     ]
